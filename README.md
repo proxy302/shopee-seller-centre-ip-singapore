@@ -62,8 +62,6 @@ Staff should not sign in with the owner's password. Shopee's sub-account system 
 
 Proxy302's static ISP IPs are priced per IP and the same in every country: 1 day $0.50, 30 days $7.99, 60 days $15.98, 90 days $23.97. HTTP or SOCKS5 is chosen at purchase, one protocol per IP.
 
-Black Friday, 24 Nov to 4 Dec 2026 (UTC+8): static ISP 60 days $14.00 and 90 days $18.00; 1 to 30 days unchanged. <!-- bf2026 -->
-
 Singapore is on [proxy302.com/locations](https://proxy302.com/locations/); all prices are on [proxy302.com/pricing](https://proxy302.com/pricing/).
 
 ## 5. Setting it up
